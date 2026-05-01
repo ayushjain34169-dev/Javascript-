@@ -1,0 +1,41 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.top-buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.color-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.button{
+    width: 60px;
+    height: 60px;
+    border: 2px solid black;
+    margin: 5px;
+    cursor: pointer;
+
+}
+#grey{
+    background-color: grey;
+}
+#white{
+    background-color: rgb(242, 238, 238);
+}
+#blue{
+    background-color: #1264df;
+}
+#yellow{
+    background-color: yellow;
+}
+#purple{
+    background-color: purple;
+}

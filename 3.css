@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.center {
+  text-align: center;
+}
+
+.label {
+  color: white;
+  margin-bottom: 10px;
+  display: block;
+}
+
+#box {
+  width: 260px;
+  height: 60px;
+  background: orange;
+  border-radius: 8px;
+}

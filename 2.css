@@ -1,0 +1,27 @@
+.container h1{
+    display:flex;
+    cursor: pointer;
+    justify-content: center;
+}
+.container form p{
+    display: flex;
+    cursor: pointer;
+    justify-content: center;
+    
+}
+form{
+    /* display: block;
+    cursor: pointer;
+    align-items: center; */
+    text-align: center;
+
+}
+.container h3{
+    display: flex;
+    cursor: pointer;
+    justify-content: center;
+    
+}
+body{
+    background-color:rgb(245, 127, 127);
+}
